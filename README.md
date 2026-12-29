@@ -1,4 +1,6 @@
-# 👋 Hi there, I’m Tymoteusz Miller
+[![ScholarlyIndex 2026](https://scholarlyindex.com/badge/SI-b891402d7930d2df.svg)](https://scholarlyindex.com/scholar/SI-b891402d7930d2df)
+
+# Hi there, I’m Tymoteusz Miller
 
 💡 Data Scientist · AI Researcher · Open Science Advocate  
 🧠 PhD in Biology · Building Scientific Software in Python & Julia  
