@@ -46,8 +46,8 @@
 
 ### GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=TyMill&show_icons=true&hide_title=true&theme=dracula)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TyMill&layout=compact&theme=dracula)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=TyMill&show_icons=true&hide_title=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TyMill&layout=compact)
 
 
 ✨ *Building tools, teaching AI, and making science open to everyone.*
